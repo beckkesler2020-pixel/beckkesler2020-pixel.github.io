@@ -8,185 +8,40 @@
     <title>Beck Kesler | Mechanical Engineering</title>
 
     <link rel="stylesheet" href="style.css">
-</head>
+<link rel="stylesheet" href="theme.css"></head>
 
 <body>
 
-<header>
-    <div class="container">
-        <nav>
-            <div class="logo">Beck Kesler</div>
-
-            <div class="nav-links">
-                <a href="#projects">Projects</a>
-                <a href="#about">About</a>
-                <a href="Resume.pdf">Resume</a>
-                <a href="mailto:b8w2k3@gmail.com">Contact</a>
-            </div>
-        </nav>
-    </div>
-</header>
+<header><nav class="wrap"><a class="brand" href="index.html" aria-label="Beck Kesler home">BK<span>.</span></a>
+<a href="#projects">Projects</a><a href="#about">About</a><a href="Resume.pdf">Résumé ↗</a><a href="mailto:b8w2k3@gmail.com">Contact ↗</a></nav></header>
 
 
 <main>
-
-    <!-- INTRODUCTION -->
-
-    <section class="hero">
-        <div class="container hero-layout">
-    
-            <div class="hero-text">
-                <h1>Beck Kesler</h1>
-    
-                <h2>Mechanical Engineering</h2>
-    
-                <p>
-                    Mechanical engineering student with experience in CFD,
-                    automotive systems, experimental research, and hands-on
-                    mechanical design and testing.
-                </p>
-            </div>
-    
-            <div class="hero-photo">
-                <img src="beck-photo.jpeg"
-                     alt="Beck Kesler">
-            </div>
-    
-        </div>
-    </section>
-
-
-    <!-- PROJECTS -->
-
-    <section class="projects" id="projects">
-
-        <div class="container">
-
-            <h2>Engineering Projects</h2>
-
-            <div class="project-grid">
-
-
-                <!-- HOVERFOIL -->
-
-                <a href="hoverfoil.html" class="project-card project-link">
-
-                    <div class="project-image">
-                        <img src="hoverfoil-cfd.png"
-                             alt="CFD streamlines around the STOL hoverfoil">
-                    </div>
-
-                    <div class="project-info">
-
-                        <h3>STOL Hoverfoil Research</h3>
-
-                        <p>
-                            CFD modeling and testing of hydrofoils with underwing
-                            air injection to investigate lift and drag performance.
-                        </p>
-
-                        <div class="tags">
-                            CFD • STAR-CCM+ • Aerodynamics
-                        </div>
-
-                    </div>
-
-                </a>
-
-
-                <!-- FORMULA E -->
-                <a href="fsae.html" class="project-card project-link">
-                    <div class="project-card">
-    
-                        <div class="project-image">
-                            <img src="powertrain-hero.png"
-                                 alt="BYU Formula SAE electric powertrain">
-                        </div>
-    
-                        <div class="project-info">
-    
-                            <h3>BYU Formula E</h3>
-    
-                            <p>
-                                Powertrain development and tractive battery engineering
-                                for BYU's Formula SAE electric race car.
-                            </p>
-    
-                            <div class="tags">
-                                FEA • Thermal Analysis • Powertrain
-                            </div>
-    
-                        </div>
-    
-                    </div>
-                </a>
-
-                <!-- SPECTROSCOPY -->
-
-                <a href="spectroscopy.html" class="project-card project-link">
-                    <div class="project-card">
-    
-                        <div class="project-image">
-                            <img src="laser-setup.png"
-                                 alt="Thermal spectroscopy experimental setup">
-                        </div>
-    
-                        <div class="project-info">
-    
-                            <h3>Thermal Spectroscopy Research</h3>
-    
-                            <p>
-                                Experimental research using high-powered lasers to
-                                investigate thermal diffusivity of materials.
-                            </p>
-    
-                            <div class="tags">
-                                Experimental Testing • Thermal Science
-                            </div>
-    
-                        </div>
-    
-                    </div>
-                </a>
-
-                <a href="saab.html" class="project-card project-link">
-
-                    <div class="project-image">
-                        <img
+<section class="intro"><canvas aria-hidden="true"></canvas>
+<div class="wrap"><div class="copy"><small>Mechanical engineering</small>
+<h1>Beck Kesler<span>.</span></h1>
+<p>I study how fluids move and machines perform, from hydrofoils in a water tunnel to electric race cars on the track.</p>
+<a class="cta" href="#projects">Explore projects ↓</a></div>
+<div class="controls"><button aria-label="Pause flow">Ⅱ</button><label for="angle">Foil angle</label><input id="angle" type="range" min="-8" max="12" value="6"><output for="angle">6°</output><em>Illustrative flow</em></div></div>
+</section><script src="flow.js" defer></script>
+<section class="wrap" id="projects"><h2>Selected projects<span>.</span></h2><a class="entry" href="hoverfoil.html"><img src="hoverfoil-cfd.png"
+                             alt="CFD streamlines around the STOL hoverfoil"><div><small>01 / CFD • STAR-CCM+ • Aerodynamics</small><h3>STOL Hoverfoil Research</h3><p>I compared eight groups of foil designs in STAR-CCM+. A smooth channel and circular air outlet gave the best combination of lift and drag.</p><b>View project ↗</b></div></a>
+<a class="entry" href="fsae.html"><img src="powertrain-hero.png"
+                                 alt="BYU Formula SAE electric powertrain"><div><small>02 / FEA • Thermal Analysis • Powertrain</small><h3>BYU Formula SAE Electric</h3><p>I led a 10-person powertrain team and designed the maintenance plugs that connect nine battery segments into a 432 V system.</p><b>View project ↗</b></div></a>
+<a class="entry" href="spectroscopy.html"><img src="laser-setup.png"
+                                 alt="Thermal spectroscopy experimental setup"><div><small>03 / Experimental Testing • Thermal Science</small><h3>Thermal Spectroscopy Research</h3><p>Experimental research using high-powered lasers to
+                                investigate thermal diffusivity of materials.</p><b>View project ↗</b></div></a>
+<a class="entry" href="saab.html"><img
                             src="saab-900.jpg"
-                            alt="1991 Saab 900">
-                    </div>
-                
-                    <div class="project-info">
-                
-                        <h3>1991 Saab 900 Restoration</h3>
-                
-                        <p>
-                            Hands-on restoration of mechanical, electrical,
-                            fuel, cooling, suspension, and interior systems.
-                        </p>
-                
-                        <div class="tags">
-                            Automotive • Mechanical Repair • Troubleshooting
-                        </div>
-                
-                    </div>
-                
-                </a>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT -->
+                            alt="1991 Saab 900"><div><small>04 / Automotive • Mechanical Repair • Troubleshooting</small><h3>1991 Saab 900 Restoration</h3><p>Hands-on restoration of mechanical, electrical,
+                            fuel, cooling, suspension, and interior systems.</p><b>View project ↗</b></div></a>
+</section><!-- ABOUT -->
 
     <section id="about" class="about-section">
         <div class="container">
     
             <div class="about-heading">
-                <h2>About Me</h2>
+                <h2>About me<span>.</span></h2>
             </div>
     
             <div class="about-intro">
@@ -216,14 +71,14 @@
                 </div>
     
                 <div class="about-featured-photo">
-                    <img src="graduation.JPG"
-                         alt="Graduation">
+                    <img src="beck-photo.jpeg"
+                         alt="Beck Kesler">
                 </div>
     
             </div>
     
     
-            <div class="about-gallery">
+            <div class="about-gallery"><figure class="about-photo"><img src="graduation.JPG" alt="Graduation"><figcaption>Graduation</figcaption></figure>
     
                 <figure class="about-photo">
                     <img src="timp.jpeg"
